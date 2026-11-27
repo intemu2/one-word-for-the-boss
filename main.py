@@ -4,8 +4,9 @@ Writes a single word (13 characters) to /output/entry.txt:
 the one word that describes the entrant's boss.
 
 The word: the boss answers every problem with another meeting,
-so every problem becomes a meeting about a meeting. A
-Meetingaholic does not manage work; the meeting is the work.
+so every problem becomes a meeting about a meeting — and the
+meeting about the meeting needs a pre-meeting. A Meetingaholic
+does not manage work; the meeting is the work.
 
 Deterministic: no network, no environment, no files outside this
 repository. The output is byte-identical on every run.
